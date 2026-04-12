@@ -1,0 +1,119 @@
+{
+  "run_id": "run_20260316_001",
+  "generated_at": "2026-03-16T08:42:11Z",
+  "period": {
+    "start": "2026-03-09",
+    "end": "2026-03-15"
+  },
+  "top_complaints": [
+    {
+      "topic": "Network dead zones on interstate highways",
+      "pillar": "Network Performance",
+      "category": "Coverage",
+      "volume": 187,
+      "volume_pct": 7.1,
+      "brand": "T-Mobile US",
+      "sentiment_breakdown": {
+        "Negative": 94.1,
+        "Neutral": 4.8,
+        "Positive": 1.1
+      },
+      "representative_signal": "Lost signal completely for 45 minutes driving I-70 through Kansas. Switched to hotspot from my wife's Verizon — worked fine the whole time."
+    },
+    {
+      "topic": "Unexpected charges on monthly bill",
+      "pillar": "Pricing and Plans",
+      "category": "Billing",
+      "volume": 163,
+      "volume_pct": 6.2,
+      "brand": "T-Mobile US",
+      "sentiment_breakdown": {
+        "Negative": 91.4,
+        "Neutral": 6.1,
+        "Positive": 2.5
+      },
+      "representative_signal": "Third month in a row I've been charged for an international plan I never activated. Call center said they'd fix it — same charge appeared again."
+    },
+    {
+      "topic": "Customer support wait times exceeding 45 minutes",
+      "pillar": "Customer Experience",
+      "category": "Support",
+      "volume": 144,
+      "volume_pct": 5.5,
+      "brand": "T-Mobile US",
+      "sentiment_breakdown": {
+        "Negative": 88.9,
+        "Neutral": 8.3,
+        "Positive": 2.8
+      },
+      "representative_signal": "On hold for 52 minutes to dispute a charge. The irony of a communications company that can't communicate."
+    }
+  ],
+  "emerging_topics": [
+    {
+      "topic": "Satellite connectivity expectations (Starlink partnership)",
+      "pillar": "Network Performance",
+      "category": "Technology",
+      "current_cycle_pct": 2.3,
+      "prior_cycle_pct": 0.4,
+      "growth_rate": 4.75,
+      "signal": "Positive — users excited about coverage expansion, asking about timeline",
+      "brand": "T-Mobile US"
+    },
+    {
+      "topic": "5G Home Internet as cable replacement",
+      "pillar": "Products and Plans",
+      "category": "Home Internet",
+      "current_cycle_pct": 3.1,
+      "prior_cycle_pct": 0.8,
+      "growth_rate": 2.88,
+      "signal": "Mixed — positive on price, negative on speeds during peak hours",
+      "brand": "T-Mobile US"
+    }
+  ],
+  "sentiment_gap": {
+    "narrative": "T-Mobile's NSS of -12.4 represents a meaningful 6.3-point improvement over Verizon (-18.7) and a 8.8-point advantage over AT&T (-21.2). The gap is driven primarily by T-Mobile's stronger performance in Pricing and Plans (+4.2 NSS) where competitors draw heavier billing complaints. Network Performance remains T-Mobile's weakest pillar relative to competition — rural and highway coverage complaints are disproportionate compared to urban performance scores.",
+    "nss_comparison": {
+      "T-Mobile US": -12.4,
+      "Verizon": -18.7,
+      "AT-T Mobility": -21.2
+    }
+  },
+  "emotion_signals": {
+    "summary": "Frustration dominates at 58% of T-Mobile posts (vs. 64% Verizon, 67% AT&T) — a relative positive signal. Satisfaction at 21% is the highest among the three brands, driven by device upgrade experience and international roaming posts. Confusion (14%) concentrates around billing transparency and plan change communications.",
+    "distribution": {
+      "T-Mobile US": {
+        "Frustration": 58.2,
+        "Satisfaction": 21.4,
+        "Confusion": 13.7,
+        "Excitement": 6.7
+      },
+      "Verizon": {
+        "Frustration": 64.1,
+        "Satisfaction": 17.2,
+        "Confusion": 11.9,
+        "Excitement": 6.8
+      },
+      "AT-T Mobility": {
+        "Frustration": 67.3,
+        "Satisfaction": 14.8,
+        "Confusion": 12.4,
+        "Excitement": 5.5
+      }
+    }
+  },
+  "strategic_recommendations": [
+    {
+      "recommendation": "Prioritize rural and highway coverage gap resolution as the single highest-leverage action for NSS improvement. Highway dead zone complaints carry disproportionate negative weight — they correlate with churn intent language at 3.2x the rate of other complaint categories.",
+      "supporting_data": "187 posts on highway coverage, 94.1% Negative sentiment, 3.2x churn intent correlation"
+    },
+    {
+      "recommendation": "Proactive billing communication — specifically for plan change confirmations and international add-on activations — would reduce the second-largest complaint category. A post-change SMS confirmation with line-item billing preview is the intervention most frequently requested in the posts.",
+      "supporting_data": "163 billing posts, 91.4% Negative, 'unexpected charge' as the primary trigger in 78% of posts"
+    },
+    {
+      "recommendation": "Amplify Starlink partnership messaging. The emerging signal is positive and growing at 4.75x week-over-week. Customer questions center on timeline and rural availability — a targeted FAQ campaign would convert curiosity to positive sentiment before competitor narrative fills the void.",
+      "supporting_data": "2.3% of posts this cycle (0.4% prior), predominantly Positive and Curiosity emotion signals"
+    }
+  ]
+}

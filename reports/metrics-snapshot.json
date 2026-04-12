@@ -1,0 +1,93 @@
+{
+  "run_id": "run_20260316_001",
+  "period": {
+    "start": "2026-03-09",
+    "end": "2026-03-15"
+  },
+  "computed_at": "2026-03-16T07:58:03Z",
+  "total_posts": 2631,
+  "brands": {
+    "T-Mobile US": {
+      "total_posts": 1107,
+      "conversation_share_pct": 42.1,
+      "net_sentiment_score": -12.4,
+      "sentiment_distribution": {
+        "Positive": 18.3,
+        "Neutral": 51.0,
+        "Negative": 30.7
+      },
+      "intent_distribution": {
+        "Complaint": 38.2,
+        "Inquiry": 29.4,
+        "Praise": 19.1,
+        "Recommendation": 13.3
+      },
+      "emotion_distribution": {
+        "Frustration": 58.2,
+        "Satisfaction": 21.4,
+        "Confusion": 13.7,
+        "Excitement": 6.7
+      },
+      "complaint_to_praise_ratio": 2.0
+    },
+    "Verizon": {
+      "total_posts": 817,
+      "conversation_share_pct": 31.1,
+      "net_sentiment_score": -18.7,
+      "sentiment_distribution": {
+        "Positive": 13.6,
+        "Neutral": 54.1,
+        "Negative": 32.3
+      },
+      "intent_distribution": {
+        "Complaint": 44.1,
+        "Inquiry": 24.7,
+        "Praise": 16.2,
+        "Recommendation": 15.0
+      },
+      "emotion_distribution": {
+        "Frustration": 64.1,
+        "Satisfaction": 17.2,
+        "Confusion": 11.9,
+        "Excitement": 6.8
+      },
+      "complaint_to_praise_ratio": 2.7
+    },
+    "AT&T Mobility": {
+      "total_posts": 707,
+      "conversation_share_pct": 26.9,
+      "net_sentiment_score": -21.2,
+      "sentiment_distribution": {
+        "Positive": 11.2,
+        "Neutral": 56.4,
+        "Negative": 32.4
+      },
+      "intent_distribution": {
+        "Complaint": 46.8,
+        "Inquiry": 22.3,
+        "Praise": 14.6,
+        "Recommendation": 16.3
+      },
+      "emotion_distribution": {
+        "Frustration": 67.3,
+        "Satisfaction": 14.8,
+        "Confusion": 12.4,
+        "Excitement": 5.5
+      },
+      "complaint_to_praise_ratio": 3.2
+    }
+  },
+  "competitive_gaps": {
+    "nss_delta_tmobile_vs_verizon": 6.3,
+    "nss_delta_tmobile_vs_att": 8.8,
+    "complaint_rate_delta_tmobile_vs_verizon": -5.9,
+    "complaint_rate_delta_tmobile_vs_att": -8.6
+  },
+  "pipeline_metadata": {
+    "schema_validation_pass_rate": 94.2,
+    "low_confidence_pct": 1.1,
+    "api_cost_usd": 13.40,
+    "taxonomy_version": "v1.0.0",
+    "prompt_version": "v2.1.0"
+  }
+}

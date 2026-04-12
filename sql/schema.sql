@@ -179,6 +179,19 @@ CREATE TABLE IF NOT EXISTS pipeline_runs (
 );
 
 -- ─────────────────────────────────────────────
+-- Token usage tracking (cost_tracker.py)
+-- ─────────────────────────────────────────────
+CREATE TABLE IF NOT EXISTS token_usage (
+    id             INTEGER PRIMARY KEY AUTOINCREMENT,
+    run_id         TEXT    NOT NULL,
+    stage          TEXT    NOT NULL,
+    input_tokens   INTEGER NOT NULL,
+    output_tokens  INTEGER NOT NULL,
+    recorded_at    TEXT    NOT NULL DEFAULT (datetime('now')),
+    FOREIGN KEY (run_id) REFERENCES pipeline_runs (run_id)
+);
+
+-- ─────────────────────────────────────────────
 -- Indexes
 -- ─────────────────────────────────────────────
 CREATE INDEX IF NOT EXISTS idx_posts_brand       ON posts (brand);

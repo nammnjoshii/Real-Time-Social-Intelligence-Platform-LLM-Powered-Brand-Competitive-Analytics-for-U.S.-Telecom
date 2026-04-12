@@ -1,0 +1,12 @@
+# Code owners for U.S. Telecom Social Listening Platform
+# All reviews routed to DRI by default.
+
+*                   @nammnjoshii
+/src/               @nammnjoshii
+/app/               @nammnjoshii
+/tests/             @nammnjoshii
+/program/           @nammnjoshii
+/ops/               @nammnjoshii
+/docs/              @nammnjoshii
+/.github/           @nammnjoshii
+/sql/               @nammnjoshii

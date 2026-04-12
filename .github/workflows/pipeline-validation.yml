@@ -1,0 +1,32 @@
+name: Pipeline Validation
+
+on:
+  push:
+    paths:
+      - 'src/**'
+      - 'sql/**'
+
+permissions: {}
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@b4ffde65f46336ab88eb53be808477a3936bae11  # v4.1.1
+      - uses: actions/setup-python@0a5c61591373683505ea898e09a3ea4f39ef2b9c  # v5.0.0
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+      - name: Install dependencies
+        run: pip install -r requirements.txt pytest
+      - name: Schema validation tests
+        run: pytest tests/test_classify.py tests/test_clean.py tests/test_brand.py -v
+      - name: Pydantic model check
+        run: python -c "from src.models import RawPost, PostClassification, AggregatedMetrics; print('Models OK')"

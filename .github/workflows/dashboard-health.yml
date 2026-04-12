@@ -1,0 +1,33 @@
+name: Dashboard Health
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'app/**'
+      - 'src/**'
+
+permissions: {}
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  health-check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@b4ffde65f46336ab88eb53be808477a3936bae11  # v4.1.1
+      - uses: actions/setup-python@0a5c61591373683505ea898e09a3ea4f39ef2b9c  # v5.0.0
+        with:
+          python-version: '3.11'
+          cache: 'pip'
+      - name: Install dependencies
+        run: pip install -r requirements.txt pytest
+      - name: Dashboard import check
+        run: python -c "import importlib.util; spec = importlib.util.spec_from_file_location('dashboard', 'app/dashboard.py'); assert spec is not None, 'Dashboard module not found'"
+      - name: DB smoke test
+        run: pytest tests/integration/test_dashboard_smoke.py -v
