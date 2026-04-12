@@ -21,5 +21,12 @@ htmlcov/
 # Internal agent/tool configs
 .agents/
 
+# SQLite WAL / shared-memory temp files
+*.db-shm
+*.db-wal
+
+# mypy cache
+.mypy_cache/
+
 # OS
 .DS_Store

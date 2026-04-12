@@ -234,6 +234,8 @@ Full schema: [OUTPUT-SCHEMA.md](OUTPUT-SCHEMA.md) &nbsp;|&nbsp; Sample output: [
 | [WORKFLOW.md](WORKFLOW.md) | Step-by-step pipeline workflow |
 | [OUTPUT-SCHEMA.md](OUTPUT-SCHEMA.md) | Canonical output schema |
 | [CONTRIBUTING.md](CONTRIBUTING.md) | Team contribution guide |
+| [versions/](versions/) | Dashboard iteration history — v1 through v5, committed separately for delivery traceability |
+| [skills/](skills/) | Prompt engineering library — reusable prompt patterns for classification, taxonomy, and insight generation |
 
 ---
 
